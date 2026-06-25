@@ -5,7 +5,7 @@ import Moderation from '~/pages/moderation.vue'
 
 const mockAuthStore = {
     isTestingMode: true,
-    redirectIfUnauthenticatedUser: vi.fn(),
+    redirectIfUnauthenticatedUser: vi.fn()
 }
 
 vi.mock('~/stores/authStore', () => ({
